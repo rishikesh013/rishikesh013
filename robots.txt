@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rishikeshv.xyz/sitemap.xml
+Sitemap: https://rishikeshv.site/sitemap.xml
